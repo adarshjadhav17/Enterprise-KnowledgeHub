@@ -72,6 +72,7 @@ class Settings(BaseSettings):
     tfidf_min_score: float = Field(default=0.10, ge=0, lt=1)
     semantic_min_score: float = Field(default=0.25, ge=0, lt=1)
     run_history_limit: int = Field(default=100, gt=0)
+    chat_requests_per_hour: int = Field(default=20, gt=0, le=1000)
     max_context_chunks: int = Field(default=4, gt=0)
 
     # --- Pricing (USD per 1K tokens) —--
