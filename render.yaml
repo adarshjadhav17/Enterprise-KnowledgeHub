@@ -7,16 +7,24 @@ services:
     buildCommand: pip install -r requirements.txt
     startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --workers 1
     healthCheckPath: /api/health
-    envVars:
-      - key: PYTHON_VERSION
-        value: 3.12.8
-      - key: LLM_PROVIDER
-        value: local
-      - key: CHAT_REQUESTS_PER_HOUR
-        value: "20"
-      - key: CORS_ORIGINS
-        sync: false
-      - key: OPENAI_API_KEY
-        sync: false
-      - key: LANGSMITH_API_KEY
-        sync: false
+envVars:
+  - key: PYTHON_VERSION
+    value: 3.12.8
+  - key: LLM_PROVIDER
+    value: openai
+  - key: CHAT_REQUESTS_PER_HOUR
+    value: "20"
+  - key: CORS_ORIGINS
+    value: https://enterprise-knowledge-hub-woad.vercel.app
+  - key: OPENAI_API_KEY
+    sync: false
+  - key: LANGSMITH_API_KEY
+    sync: false
+  - key: LANGSMITH_METRICS_ENABLED
+    value: "true"
+  - key: LANGSMITH_ENDPOINT
+    value: https://aws.api.smith.langchain.com
+  - key: LANGSMITH_PROJECT
+    value: Enterprise-KnowledgeHub
+  - key: LANGSMITH_TRACING
+    value: "false"
