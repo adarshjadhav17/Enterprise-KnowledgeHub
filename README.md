@@ -10,7 +10,6 @@ Built as a prototype in **3 hours** · **26 synthetic documents** · **5 employe
 
 <!-- ![KnowledgeHub answering a two-policy question with citations](docs/screenshots/hero.png) -->
 
-> **Full write-up:** [Choosing and shaping the problem (PDF)](docs/writeup.pdf) <!-- [CONFIRM link] -->. This README covers the essentials and shows how to run the prototype.
 
 ---
 
