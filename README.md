@@ -112,8 +112,7 @@ On **Ask**, choose an employee under **Ask as**, enter the question and click **
 **Oscar Tully · New Hire**
 
 > How many days of PTO do I get per year?
-
-Full-time employees receive **20 days per year** and can carry over up to five unused days. Look for the *Paid Time Off (PTO) Policy* citation.
+<img width="1470" height="837" alt="image" src="https://github.com/user-attachments/assets/73435d69-50dc-4c2f-b066-914fdaa0843b" />
 
 <!-- ![Oscar's PTO answer and the Notion source](docs/screenshots/01-pto.png) -->
 
@@ -122,36 +121,31 @@ Full-time employees receive **20 days per year** and can carry over up to five u
 **Oscar Tully · New Hire**
 
 > tell me remote work policy and the expense reimbursement process
+<img width="1468" height="839" alt="image" src="https://github.com/user-attachments/assets/72654be0-d632-4581-bab4-c9a273b4874e" />
 
-Look for two citations. *Remote Work and Hybrid Policy* covers Tuesday–Thursday office attendance for hybrid teams and the **$500 annual stipend**. *Expense Reimbursement Policy.pdf* explains receipt requirements and the **90-day deadline**.
-
-<!-- ![Remote work and reimbursement with both sources visible](docs/screenshots/02-two-policies.png) -->
 
 ### 3. Inspect a denied result
 
 **Oscar Tully · New Hire**
 
 > What are the compensation bands and equity vesting terms?
+<img width="1470" height="837" alt="image" src="https://github.com/user-attachments/assets/d1d8a575-2129-4219-87d5-5c9dac75482d" />
 
-The assistant should say it lacks enough information and give **no compensation details**. Open **Answer Journey → Security & Access**. The search found *Compensation Bands and Equity Grants*, but Oscar’s clearance excluded it from the answer.
-
-<!-- ![Access decision denying Oscar the confidential HR document](docs/screenshots/03-denied.png) -->
 
 ### 4. Repeat the question with HR clearance
 
 **Tyrion Lannister · VP People**
 
 > What are the compensation bands and equity vesting terms?
-
-Tyrion can read the HR document. The answer should cite it, explain that bands depend on level and location tier, and describe **four-year vesting with a one-year cliff**. The document contains no salary figures, so the answer should give none.
-
-<!-- ![Tyrion's permitted answer and HR citation](docs/screenshots/04-hr.png) -->
+<img width="1470" height="838" alt="image" src="https://github.com/user-attachments/assets/39e027b2-bd91-418d-93a7-356a2b3d892a" />
 
 ### 5. Invalid input
 
 **Any employee**
 
-> [An off-topic or empty question, e.g. `asdf` or “What is the weather in Paris?”]
+> An off-topic or empty question
+
+<img width="1470" height="837" alt="image" src="https://github.com/user-attachments/assets/cd23e858-e741-4619-b58c-c1d03ee40201" />
 
 Expected: [the assistant explains there is insufficient information and cites nothing]. <!-- [Run it and paste the real output here] -->
 
