@@ -149,6 +149,16 @@ On **Ask**, choose an employee under **Ask as**, enter the question and click **
 
 Expected: [the assistant explains there is insufficient information and cites nothing]. <!-- [Run it and paste the real output here] -->
 
+### 6. Answer Journey
+
+<img width="1470" height="609" alt="image" src="https://github.com/user-attachments/assets/85244cb7-d3d2-42f1-aa1f-da7c5af3562d" />
+
+<img width="1469" height="837" alt="image" src="https://github.com/user-attachments/assets/b3463f70-b145-4761-9fe9-e90e7eb7d322" />
+
+<img width="1470" height="797" alt="image" src="https://github.com/user-attachments/assets/efb739a8-19d8-4b74-a6f9-12f26da3c173" />
+
+
+
 ---
 
 ## 5. How it works
