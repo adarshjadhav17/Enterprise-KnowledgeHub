@@ -1,0 +1,40 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Frontend
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local machine files
+.DS_Store
+*.log
+
+# Local IDE files and publication artifacts
+.vscode/
+.idea/
+*.bundle
+.local-publish/
+
+# Local credential files
+*.pem
+*.key
+*.p12
+*.pfx
+.netrc
+.npmrc
+credentials.json
+secrets.json

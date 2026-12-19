@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
+
+:root {
+  --bg: #f7f6f2;
+  --bg-subtle: #f0f2ee;
+  --bg-panel: #ffffff;
+  --border: #e1e5df;
+  --border-strong: #c9d3cc;
+  --shadow-soft: 0 4px 18px rgba(35, 65, 56, 0.05);
+  --ink: #12141a;
+  --ink-soft: #565c6b;
+  --ink-faint: #8a90a0;
+
+  --accent: #28766b;
+  --accent-soft: #e2efea;
+  --accent-ink: #205e55;
+
+  /* --- Agent identity colors, one per node in the graph --- */
+  --query: #06b6d4;
+  --query-soft: #e3f9fc;
+  --wiki: #3b82f6;
+  --wiki-soft: #eaf1ff;
+  --notion: #6366f1;
+  --notion-soft: #ecebfe;
+  --slack: #ec4899;
+  --slack-soft: #fdeaf4;
+  --pdf: #f97316;
+  --pdf-soft: #fef1e7;
+  --permission: #f43f5e;
+  --permission-soft: #fdeaee;
+  --synthesis: #10b981;
+  --synthesis-soft: #e6f8f1;
+
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #f43f5e;
+
+  --radius-lg: 18px;
+
+  --font-display: "Space Grotesk", "Inter", sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: linear-gradient(145deg, #faf9f6 0%, var(--bg) 60%, #eef3ef 100%);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+button { font-family: inherit; }
+::selection { background: var(--accent-soft); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.scrollbar-thin::-webkit-scrollbar { width: 8px; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 999px; }
+
+.chat-welcome {
+  position: relative;
+  isolation: isolate;
+}
+.chat-welcome::before {
+  content: "";
+  position: absolute;
+  inset: -36px -16px auto;
+  height: 180px;
+  background: radial-gradient(ellipse at 30% 40%, rgba(97, 170, 148, 0.14), transparent 70%);
+  z-index: -1;
+  pointer-events: none;
+}
+.chat-suggestion:hover {
+  border-color: var(--accent) !important;
+}
+.chat-composer:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
